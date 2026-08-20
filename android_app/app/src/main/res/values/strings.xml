@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quishing Guard</string>
+    <string name="app_tagline">Zero-Trust QR Phishing &amp; Sticker Tampering Protection</string>
+    <string name="scan_now">SCAN QR CODE</string>
+    <string name="case_studies">REAL-WORLD CASES</string>
+    <string name="stage1_title">Stage 1: Physical Analysis (DCT &amp; Entropy)</string>
+    <string name="stage2_title">Stage 2: Network Hop Verification</string>
+    <string name="stage3_title">Stage 3: Docker Sandbox Execution</string>
+    <string name="verdict_safe">SAFE - TRUSTED QR</string>
+    <string name="verdict_suspicious">SUSPICIOUS - PROCEED WITH CAUTION</string>
+    <string name="verdict_danger">CRITICAL MALICIOUS THREAT</string>
+</resources>

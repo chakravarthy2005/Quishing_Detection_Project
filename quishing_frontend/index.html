@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quishing Guard - Zero-Trust QR Threat Detection Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Navigation Header -->
+        <header class="navbar">
+            <div class="brand">
+                <div class="shield-icon">🛡️</div>
+                <div>
+                    <h1>QUISHING GUARD</h1>
+                    <p class="tagline">Zero-Trust QR Phishing &amp; Physical Tampering Detection System</p>
+                </div>
+            </div>
+            <div class="server-config">
+                <div class="secure-toggle">
+                    <span class="secure-badge">🔒 AES-256 ENCRYPTED API</span>
+                </div>
+                <div class="system-status">
+                    <span class="status-indicator active"></span>
+                    <span class="status-text" id="serverStatusText">DOCKER SANDBOX ONLINE</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Layout -->
+        <main class="dashboard-grid">
+            <!-- Left Panel: Scanner & Input Hub -->
+            <section class="panel input-panel">
+                <h2>1. QR Scanner &amp; Payload Hub</h2>
+                
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-icon">📷</div>
+                    <p>Drag &amp; Drop QR Image or Click to Upload</p>
+                    <span class="drop-sub">Parses QR Matrix, Version &amp; Spectral Noise</span>
+                    <input type="file" id="qrFileInput" accept="image/*" style="display: none;">
+                </div>
+
+                <div class="divider"><span>OR MANUAL TARGET PAYLOAD</span></div>
+
+                <div class="input-group">
+                    <label for="qrInput">QR Content / Target URL</label>
+                    <input type="text" id="qrInput" placeholder="http://parking-pay-delhi-2025.sticker-tamper.xyz/meter?id=104" value="http://parking-pay-delhi-2025.sticker-tamper.xyz/meter?id=104">
+                </div>
+
+                <button class="btn btn-primary" id="btnScan">
+                    <span class="btn-icon">⚡</span> DETONATE IN CLOUD DOCKER SANDBOX
+                </button>
+
+                <!-- Benchmark Quick Sample Selector -->
+                <div class="test-cases-section">
+                    <h3>Benchmark Test Samples</h3>
+                    <div class="case-buttons">
+                        <button class="case-btn danger" data-case="delhi">Delhi Parking Fraud</button>
+                        <button class="case-btn warning" data-case="olx">Bengaluru OLX Scam</button>
+                        <button class="case-btn danger" data-case="cloaked">Cloaked Time-Delay Malware</button>
+                        <button class="case-btn danger" data-case="sticker">Physical Sticker Overlay</button>
+                        <button class="case-btn success" data-case="benign">Legitimate UPI Merchant</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Threat Assessment & 3-Tab Results -->
+            <section class="panel report-panel">
+                <h2>2. Zero-Trust Verification Engine</h2>
+
+                <!-- Live 3-Stage Progress Loader Overlay / Card -->
+                <div class="pipeline-progress-container" id="pipelineProgressContainer" style="display: none;">
+                    <div class="progress-header">
+                        <span class="progress-title">⚡ EXECUTING ZERO-TRUST PIPELINE</span>
+                        <span class="progress-pct" id="totalProgressPct">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="totalProgressBarFill"></div>
+                    </div>
+                    <div class="stages-step-grid">
+                        <div class="step-card" id="step1Card">
+                            <div class="step-badge" id="s1PctBadge">0%</div>
+                            <div class="step-name">Stage 1: Physical Layer</div>
+                            <div class="step-desc">DCT Noise &amp; Entropy</div>
+                        </div>
+                        <div class="step-card" id="step2Card">
+                            <div class="step-badge" id="s2PctBadge">0%</div>
+                            <div class="step-name">Stage 2: Network Layer</div>
+                            <div class="step-desc">Hops &amp; WHOIS Age</div>
+                        </div>
+                        <div class="step-card" id="step3Card">
+                            <div class="step-badge" id="s3PctBadge">0%</div>
+                            <div class="step-name">Stage 3: Docker Sandbox</div>
+                            <div class="step-desc">Human Mimicry</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Section Container -->
+                <div class="results-container" id="resultsContainer">
+                    <!-- Tab Navigation Bar -->
+                    <div class="results-tabs">
+                        <button class="tab-btn active" data-tab="tabOverview">
+                            <span>📋</span> Overview &amp; Justification
+                        </button>
+                        <button class="tab-btn" data-tab="tabGraphical">
+                            <span>📊</span> Graphical Analytics
+                        </button>
+                        <button class="tab-btn" data-tab="tabRecommendations">
+                            <span>🛡️</span> Recommendations
+                        </button>
+                    </div>
+
+                    <!-- TAB 1: OVERVIEW & TECHNICAL JUSTIFICATION -->
+                    <div class="tab-content active" id="tabOverview">
+                        <div class="risk-summary-card">
+                            <div class="gauge-container">
+                                <svg class="gauge-svg" viewBox="0 0 120 120">
+                                    <circle class="gauge-bg" cx="60" cy="60" r="50"></circle>
+                                    <circle class="gauge-fill" id="gaugeFill" cx="60" cy="60" r="50"></circle>
+                                </svg>
+                                <div class="gauge-text">
+                                    <span class="score-val" id="scoreVal">0</span>
+                                    <span class="score-lbl">RISK SCORE</span>
+                                </div>
+                            </div>
+                            <div class="verdict-info">
+                                <div class="verdict-badge" id="verdictBadge">READY FOR DETONATION</div>
+                                <p class="target-url-display" id="targetUrlDisplay">No target scanned yet.</p>
+                            </div>
+                        </div>
+
+                        <!-- Technical Justification Box -->
+                        <div class="justification-box">
+                            <h3>🔍 Technical Score Justification</h3>
+                            <p class="justification-text" id="justificationText">
+                                Initiate scan to evaluate spectral energy, redirect depth, and cloaked behavioral triggers.
+                            </p>
+                        </div>
+
+                        <!-- Anomalies Log -->
+                        <div class="issues-box">
+                            <h3>⚠️ Detected Threat Anomalies</h3>
+                            <ul class="issues-list" id="issuesList">
+                                <li>System ready. Submit QR code or link to initiate detonation.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Live Docker Sandbox Screenshot Preview -->
+                        <div class="screenshot-box">
+                            <h3>📷 Docker Sandbox Live Render</h3>
+                            <div class="preview-frame">
+                                <img id="sandboxImg" src="" alt="Sandbox Web Preview" style="display: none;">
+                                <div class="frame-placeholder" id="framePlaceholder">
+                                    <span>Rendered Web Screen Will Appear Here After Sandbox Execution</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: GRAPHICAL ANALYTICS -->
+                    <div class="tab-content" id="tabGraphical">
+                        <div class="charts-grid">
+                            <!-- Chart 1: DCT Spectral Noise Frequency Spectrum -->
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h4>Stage 1: DCT Spectral Frequency Spectrum</h4>
+                                    <span class="chart-tag">Frequency Domain (16 Bins)</span>
+                                </div>
+                                <div class="canvas-wrapper">
+                                    <canvas id="dctSpectrumCanvas" width="480" height="200"></canvas>
+                                </div>
+                                <p class="chart-caption">Spikes in bins 10-16 indicate high-frequency physical sticker overlay noise.</p>
+                            </div>
+
+                            <!-- Chart 2: Hop Redirect Node Graph -->
+                            <div class="chart-card">
+                                <div class="chart-header">
+                                    <h4>Stage 2: Recursive Redirect Hop Tree</h4>
+                                    <span class="chart-tag" id="hopCountTag">0 Hops</span>
+                                </div>
+                                <div class="canvas-wrapper">
+                                    <canvas id="hopGraphCanvas" width="480" height="200"></canvas>
+                                </div>
+                                <p class="chart-caption">Visualizes URL jump chain from initial QR code to final destination server.</p>
+                            </div>
+
+                            <!-- Chart 3: Threat Layer Breakdown -->
+                            <div class="chart-card full-width">
+                                <div class="chart-header">
+                                    <h4>Unified 3-Layer Risk Distribution</h4>
+                                    <span class="chart-tag">Score Breakdown</span>
+                                </div>
+                                <div class="canvas-wrapper">
+                                    <canvas id="layerBreakdownCanvas" width="480" height="180"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3: USER RECOMMENDATIONS & SAFETY ACTION -->
+                    <div class="tab-content" id="tabRecommendations">
+                        <div class="recommendations-card">
+                            <div class="rec-header">
+                                <div class="rec-icon">🛡️</div>
+                                <div>
+                                    <h3>Zero-Trust Action Protocol</h3>
+                                    <p class="rec-subtitle">Recommended safety instructions for user</p>
+                                </div>
+                            </div>
+
+                            <div class="rec-body" id="recBodyContent">
+                                <div class="rec-step">
+                                    <span class="step-num">1</span>
+                                    <div class="step-text">
+                                        <strong>Verify Physical QR Code:</strong> Inspect QR sticker for physical seams or double layer overlays.
+                                    </div>
+                                </div>
+                                <div class="rec-step">
+                                    <span class="step-num">2</span>
+                                    <div class="step-text">
+                                        <strong>Check Domain &amp; SSL:</strong> Ensure URL matches official merchant domain before entering payment info.
+                                    </div>
+                                </div>
+                                <div class="rec-step">
+                                    <span class="step-num">3</span>
+                                    <div class="step-text">
+                                        <strong>Sandbox Isolation:</strong> Always detonate unknown URLs in cloud sandbox prior to mobile execution.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="action-buttons-group">
+                                <button class="btn btn-secondary" id="btnCopyUrl">
+                                    <span>🔗</span> Copy URL
+                                </button>
+                                <button class="btn btn-danger" id="btnBlockDomain">
+                                    <span>⛔</span> Block &amp; Report Domain
+                                </button>
+                                <button class="btn btn-success" id="btnProceedSafe">
+                                    <span>🚀</span> Proceed with Safety Shield
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

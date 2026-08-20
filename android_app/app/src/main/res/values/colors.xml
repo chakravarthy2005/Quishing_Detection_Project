@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark_navy">#0D1117</color>
+    <color name="card_surface">#161B22</color>
+    <color name="card_border">#30363D</color>
+    
+    <color name="cyber_cyan">#00F2FE</color>
+    <color name="neon_emerald">#00E676</color>
+    <color name="warning_amber">#FFD600</color>
+    <color name="danger_coral">#FF3D00</color>
+    
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_muted">#484F58</color>
+    
+    <color name="purple_accent">#7C4DFF</color>
+    <color name="button_bg">#21262D</color>
+</resources>

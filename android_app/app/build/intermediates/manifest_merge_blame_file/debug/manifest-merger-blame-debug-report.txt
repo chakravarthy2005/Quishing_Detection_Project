@@ -1,0 +1,229 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.quishing.detection"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:5:5-65
+11-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:5:22-62
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <uses-feature
+15-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:9:5-85
+16        android:name="android.hardware.camera"
+16-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:9:19-57
+17        android:required="false" />
+17-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:9:58-82
+18    <uses-feature
+18-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:10:5-95
+19        android:name="android.hardware.camera.autofocus"
+19-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:10:19-67
+20        android:required="false" />
+20-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:10:68-92
+21    <uses-feature
+21-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+22        android:name="android.hardware.camera.front"
+22-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+23        android:required="false" />
+23-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+24    <uses-feature
+24-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+25        android:name="android.hardware.camera.flash"
+25-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+26        android:required="false" />
+26-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+27    <uses-feature
+27-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+28        android:name="android.hardware.screen.landscape"
+28-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+29        android:required="false" />
+29-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+30    <uses-feature
+30-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+31        android:name="android.hardware.wifi"
+31-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+32        android:required="false" />
+32-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+33
+34    <permission
+34-->[androidx.core:core:1.9.0] C:\Users\PC\.gradle\caches\8.9\transforms\d64f7bb568a2326024cb24496aaf5843\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+35        android:name="com.quishing.detection.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+35-->[androidx.core:core:1.9.0] C:\Users\PC\.gradle\caches\8.9\transforms\d64f7bb568a2326024cb24496aaf5843\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+36        android:protectionLevel="signature" />
+36-->[androidx.core:core:1.9.0] C:\Users\PC\.gradle\caches\8.9\transforms\d64f7bb568a2326024cb24496aaf5843\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+37
+38    <uses-permission android:name="com.quishing.detection.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+38-->[androidx.core:core:1.9.0] C:\Users\PC\.gradle\caches\8.9\transforms\d64f7bb568a2326024cb24496aaf5843\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+38-->[androidx.core:core:1.9.0] C:\Users\PC\.gradle\caches\8.9\transforms\d64f7bb568a2326024cb24496aaf5843\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+39
+40    <application
+40-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:12:5-45:19
+41        android:allowBackup="true"
+41-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:13:9-35
+42        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+42-->[androidx.core:core:1.9.0] C:\Users\PC\.gradle\caches\8.9\transforms\d64f7bb568a2326024cb24496aaf5843\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+43        android:debuggable="true"
+44        android:extractNativeLibs="false"
+45        android:icon="@android:drawable/sym_def_app_icon"
+45-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:14:9-58
+46        android:label="Quishing Guard"
+46-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:15:9-39
+47        android:supportsRtl="true"
+47-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:16:9-35
+48        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+48-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:18:9-77
+49        android:usesCleartextTraffic="true" >
+49-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:17:9-44
+50        <activity
+50-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:20:9-28:20
+51            android:name="com.quishing.detection.MainActivity"
+51-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:21:13-63
+52            android:exported="true"
+52-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:22:13-36
+53            android:screenOrientation="portrait" >
+53-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:23:13-49
+54            <intent-filter>
+54-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:24:13-27:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:25:17-69
+55-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:25:25-66
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:26:17-77
+57-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:26:27-74
+58            </intent-filter>
+59        </activity>
+60        <activity
+60-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:30:9-33:52
+61            android:name="com.quishing.detection.ScanActivity"
+61-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:31:13-63
+62            android:exported="false"
+62-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:32:13-37
+63            android:screenOrientation="portrait" />
+63-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:33:13-49
+64        <activity
+64-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:35:9-38:52
+65            android:name="com.quishing.detection.RiskReportActivity"
+65-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:36:13-69
+66            android:exported="false"
+66-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:37:13-37
+67            android:screenOrientation="portrait" />
+67-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:38:13-49
+68        <activity
+68-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:40:9-43:52
+69            android:name="com.quishing.detection.TestCasesActivity"
+69-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:41:13-68
+70            android:exported="false"
+70-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:42:13-37
+71            android:screenOrientation="portrait" />
+71-->C:\Users\PC\OneDrive\Pictures\Major_Project\Quishing_Detection_Project\android_app\app\src\main\AndroidManifest.xml:43:13-49
+72
+73        <service
+73-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:24:9-33:19
+74            android:name="androidx.camera.core.impl.MetadataHolderService"
+74-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:25:13-75
+75            android:enabled="false"
+75-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:26:13-36
+76            android:exported="false" >
+76-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:27:13-37
+77            <meta-data
+77-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:30:13-32:89
+78                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+78-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:31:17-103
+79                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+79-->[androidx.camera:camera-camera2:1.3.1] C:\Users\PC\.gradle\caches\8.9\transforms\b0fcf8453c5c6f3b8dae173b0df8b0b0\transformed\camera-camera2-1.3.1\AndroidManifest.xml:32:17-86
+80        </service>
+81
+82        <activity
+82-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+83            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+83-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+84            android:clearTaskOnLaunch="true"
+84-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+85            android:screenOrientation="sensorLandscape"
+85-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+86            android:stateNotNeeded="true"
+86-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+87            android:theme="@style/zxing_CaptureTheme"
+87-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+88            android:windowSoftInputMode="stateAlwaysHidden" />
+88-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\f1552c268b8d2347b23269bd45337d43\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+89
+90        <provider
+90-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+91            android:name="androidx.startup.InitializationProvider"
+91-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+92            android:authorities="com.quishing.detection.androidx-startup"
+92-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+93            android:exported="false" >
+93-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+94            <meta-data
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+95                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+96                android:value="androidx.startup" />
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\PC\.gradle\caches\8.9\transforms\7c6f4a2d5acfd5acecb609355231e1a2\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+97            <meta-data
+97-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\PC\.gradle\caches\8.9\transforms\c3bd00b14e15bce89dd56fc3d7ef4485\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+98-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\PC\.gradle\caches\8.9\transforms\c3bd00b14e15bce89dd56fc3d7ef4485\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+99                android:value="androidx.startup" />
+99-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\PC\.gradle\caches\8.9\transforms\c3bd00b14e15bce89dd56fc3d7ef4485\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+101                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+102                android:value="androidx.startup" />
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+103        </provider>
+104
+105        <receiver
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+106            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+107            android:directBootAware="false"
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+108            android:enabled="true"
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+109            android:exported="true"
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+110            android:permission="android.permission.DUMP" >
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+112                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+113            </intent-filter>
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+115                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+116            </intent-filter>
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+118                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+119            </intent-filter>
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+121                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\PC\.gradle\caches\8.9\transforms\1b817e8899ef48078dfb34ca8f711f10\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+122            </intent-filter>
+123        </receiver>
+124    </application>
+125
+126</manifest>

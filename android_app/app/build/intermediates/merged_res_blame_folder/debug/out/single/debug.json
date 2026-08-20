@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.quishing.detection.app-merged_res-37:/layout_activity_risk_report.xml.flat",
+        "source": "com.quishing.detection.app-main-39:/layout/activity_risk_report.xml"
+    },
+    {
+        "merged": "com.quishing.detection.app-merged_res-37:/layout_activity_test_cases.xml.flat",
+        "source": "com.quishing.detection.app-main-39:/layout/activity_test_cases.xml"
+    },
+    {
+        "merged": "com.quishing.detection.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.quishing.detection.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.quishing.detection.app-merged_res-37:/layout_activity_scan.xml.flat",
+        "source": "com.quishing.detection.app-main-39:/layout/activity_scan.xml"
+    }
+]
